@@ -1,34 +1,36 @@
-# LBO de Inditex
+# Inditex LBO
 
-Ejercicio académico de *leveraged buyout* sobre Inditex: valoración de entrada, estructura de deuda, covenants y retornos del sponsor. La pregunta es si un private equity podría comprar la compañía a precio de mercado más prima y llegar a una TIR del 20%.
+[Versión en español](es/README.md)
 
-**Respuesta: no.** En el caso base la TIR es del 11,1%. Para llegar al 20% hace falta combinar un crecimiento del 10%, una salida a 20x y mucha deuda (diapositiva 17).
+An academic leveraged buyout of Inditex: entry valuation, debt structure, covenants and sponsor returns. The question is whether a private equity fund could buy the company at market price plus a premium and still reach a 20% IRR.
 
-📄 **[Ver la presentación (PDF, 17 diapositivas)](LBO_Inditex.pdf)**
+**The answer is no.** The base case returns 11.1%. Reaching 20% takes 10% sales growth, an exit at 20x and a lot of debt (slide 17).
 
-## Resultados
+**[Open the presentation (PDF, 17 slides)](Inditex_LBO.pdf)**
 
-| Crecimiento de ventas | TIR (salida 18x, 2031) | MoM | Deuda neta / EBITDA 2031 |
+## Results
+
+| Sales growth | IRR (18x exit, 2031) | MoM | Net debt / EBITDA 2031 |
 |---|---:|---:|---:|
-| 3% | 6,0% | 1,34x | 1,6x |
-| 5% | 8,6% | 1,51x | 1,3x |
-| **7% (base)** | **11,1%** | **1,69x** | **1,0x** |
-| 10%, después decreciente | 14,3% | 1,95x | 0,7x |
+| 3% | 6.0% | 1.34x | 1.6x |
+| 5% | 8.6% | 1.51x | 1.3x |
+| **7% (base)** | **11.1%** | **1.69x** | **1.0x** |
+| 10%, fading later | 14.3% | 1.95x | 0.7x |
 
-- **Entrada:** 66,97 € por acción (VWAP de 3 meses + 20%), EV de 203.666 M€, 18,1x EBITDA.
-- **Deuda:** 45.068 M€ de senior (4,0x) en Term Loan A, Term Loan B con *cash sweep* del 75% y Senior Secured Notes.
-- **Riesgo:** con salida a 16x, el caso base baja al 8,3%. Con crecimientos del 3% y del 5% se incumplen covenants desde 2030-31.
-- **Más deuda apenas ayuda:** pasar de 4,0x a 5,0x suma 0,2 puntos de TIR en el caso base.
+- Entry is at €66.97 per share (3-month VWAP plus 20%), an EV of €203,666m and 18.1x EBITDA.
+- Debt is €45,068m of senior (4.0x), split into Term Loan A, Term Loan B with a 75% cash sweep, and Senior Secured Notes.
+- With an exit at 16x the base case drops to 8.3%. At 3% and 5% growth, covenants are breached from 2030-31.
+- More debt barely helps: going from 4.0x to 5.0x adds 0.2 points of IRR in the base case.
 
-## Alcance y supuestos
+## Scope and assumptions
 
-- Cifras post-IFRS 16, con los arrendamientos restados de la caja operativa.
-- Deducibilidad de intereses limitada al 30% del EBITDA.
-- Precios de mercado de octubre de 2026 sobre el último ejercicio cerrado.
-- La fiscalidad es una aproximación y no está validada por un asesor.
+- Figures are post-IFRS 16, with lease payments deducted from operating cash flow.
+- Interest deductibility is capped at 30% of EBITDA.
+- Market prices are from October 2026, applied to the last closed financial year.
+- The tax treatment is an approximation and has not been validated by an adviser.
 
-## Créditos
+## Credits
 
-Proyecto en equipo (3 personas) para Finanzas Corporativas, Master in Financial Engineering and Innovation (MEFI), octubre de 2026.
+Team project (3 people) for Corporate Finance, Master in Financial Engineering and Innovation (MEFI), October 2026.
 
-Operación hipotética con fines académicos. Sin relación con Inditex ni con sus accionistas. No es una recomendación de inversión.
+Hypothetical transaction for academic purposes. Not affiliated with Inditex or its shareholders. Not investment advice.
